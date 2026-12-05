@@ -1,5 +1,18 @@
 # Remotion Video — Agent 驱动的视频生成项目服务
 
+<!-- techdou-show:begin -->
+
+![Remotion Video — 从字幕到有节奏的讲解动画](.github/readme/techdou-show.webp)
+
+把带时间码的 SRT 字幕拆成分镜，生成 Remotion 场景并渲染成 MP4，也可以按字幕时间轴加上配音。
+
+**可以这样问**
+
+> 把这份 SRT 字幕做成一段讲解动画，按字幕时间轴配音，最后导出 MP4。
+
+<!-- techdou-show:end -->
+
+
 > 从 SRT 字幕到完整 Remotion 视频的端到端工作流。支持 MCP 驱动、多 Provider TTS 语音合成、异步任务队列、实时 Web 控制台。
 
 > **Provenance | 来源**：改编自 B 站 [YangAgent](https://space.bilibili.com/) 分享的 Remotion 视频生成方案，在原工作流基础上重构为 MCP + 异步队列架构。
